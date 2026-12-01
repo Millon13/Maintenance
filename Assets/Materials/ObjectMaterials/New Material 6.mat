@@ -24,7 +24,8 @@ Material:
   m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
   m_Parent: {fileID: 2100000, guid: 5b547416950372a439a925e73d662a72, type: 2}
   m_ModifiedSerializedProperties: 2
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _SPECULAR_SETUP
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -41,11 +42,12 @@ Material:
     m_Ints: []
     m_Floats:
     - _Glossiness: 0.5
-    - _Metallic: 0.772
-    - _Smoothness: 0.888
+    - _Metallic: 1
+    - _Smoothness: 0
+    - _WorkflowMode: 0
     m_Colors:
-    - _BaseColor: {r: 0.21985759, g: 0.24980365, b: 0.2754717, a: 1}
-    - _Color: {r: 0.21985754, g: 0.2498036, b: 0.27547166, a: 1}
+    - _BaseColor: {r: 0.09048768, g: 0.14963329, b: 0.2679245, a: 1}
+    - _Color: {r: 0.09048765, g: 0.14963326, b: 0.26792446, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
